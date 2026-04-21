@@ -1,6 +1,6 @@
-# 🚲 E-Bike Rental Business Analysis (SQL + Power BI Project)
+# E-Bike Rental Business Analysis (SQL + Power BI Project)
 
-## 📌 Project Overview
+## Project Overview
 
 This project analyzes an e-bike rental dataset to uncover insights into user behavior, demand patterns, operational efficiency, and growth trends.
 
@@ -9,7 +9,7 @@ The project simulates a real-world analytics workflow:
 * **SQL** for data extraction and analysis
 * **Power BI** for data modeling and visualization
 
-### 🎯 Problem Statement
+### 🧩 Problem Statement
 
 An e-bike rental company aims to optimize operations and drive user growth but lacks visibility into:
 
@@ -24,11 +24,11 @@ Use data analysis to generate actionable insights that improve operational effic
 
 ---
 
-## 🗂️ Data Structure
+## Data Structure
 
 The dataset consists of three relational tables: `rides`, `stations`, and `users`.
 
-### 🚲 Rides Table
+### Rides Table
 
 | Column Name      | Data Type | Description            |
 | ---------------- | --------- | ---------------------- |
@@ -44,7 +44,7 @@ The dataset consists of three relational tables: `rides`, `stations`, and `users
 
 ---
 
-### 📍 Stations Table
+### Stations Table
 
 | Column Name  | Data Type | Description        |
 | ------------ | --------- | ------------------ |
@@ -58,7 +58,7 @@ The dataset consists of three relational tables: `rides`, `stations`, and `users
 
 ---
 
-### 👤 Users Table
+### Users Table
 
 | Column Name      | Data Type | Description           |
 | ---------------- | --------- | --------------------- |
@@ -161,7 +161,7 @@ Filtered anomalous rides to ensure accurate KPI calculations.
 
 ## 🔍 SQL Analysis & Key Insights
 
-### 👥 User Behavior
+### User Behavior
 
 ```sql
 WITH ride_metrics AS (
@@ -194,11 +194,11 @@ ORDER BY total_rides DESC;
   * ~15 min duration
   * ~3 km distance
 
-👉 Casual users ride **2x longer and farther**
+> Casual users ride **2x longer and farther**
 
 ---
 
-### ⏰ Peak Demand
+### Peak Demand
 
 ```sql
 SELECT 
@@ -217,11 +217,11 @@ ORDER BY 1;
   * **7 AM (morning commute)**
   * **1–4 PM (afternoon usage)**
 
-👉 Demand aligns with commuting patterns
+> Demand aligns with commuting patterns
 
 ---
 
-### 📍 Station Analysis
+### Station Analysis
 
 ```sql
 -- Top start stations
@@ -283,11 +283,11 @@ Rides categorized into:
 * Medium (10–30 min)
 * Long (>30 min)
 
-👉 Most rides fall into **medium and long durations**, indicating sustained usage rather than quick trips.
+> Most rides fall into **medium and long durations**, indicating sustained usage rather than quick trips.
 
 ---
 
-### ⚖️ Station Imbalance (Net Flow)
+### Station Imbalance (Net Flow)
 
 ```sql
 WITH departures AS (
@@ -326,11 +326,11 @@ ORDER BY net_flow;
 
   * High arrivals → surplus
 
-👉 Requires bike redistribution strategy
+> Requires bike redistribution strategy
 
 ---
 
-### 📈 Growth Trends
+### Growth Trends
 
 ```sql
 WITH monthly_signups AS (
@@ -355,7 +355,7 @@ ORDER BY signup_month;
 * Initial surge in user growth
 * Fluctuating month-over-month trend
 
-👉 Indicates inconsistent user acquisition
+> Indicates inconsistent user acquisition
 
 ---
 
@@ -396,7 +396,7 @@ An interactive dashboard to translate SQL insights into business-friendly visual
 
 ---
 
-### 👥 User Behavior Overview
+### User Behavior Overview
 
 ![User Behavior](/images/pbi_1_user_behavior.png)
 
@@ -408,7 +408,7 @@ An interactive dashboard to translate SQL insights into business-friendly visual
 
 ---
 
-### 📍 Operations & Station Analysis
+### Operations & Station Analysis
 
 ![Station Analysis](/images/pbi_2_operations.png)
 
@@ -417,11 +417,11 @@ An interactive dashboard to translate SQL insights into business-friendly visual
 * High-demand stations identified
 * Net flow reveals surplus vs deficit stations
 
-👉 Enables operational optimization
+> Enables operational optimization
 
 ---
 
-### 📈 User Growth & Monthly Trends
+### User Growth & Monthly Trends
 
 ![Growth](/images/pbi_3_growth_.png)
 
@@ -432,7 +432,7 @@ An interactive dashboard to translate SQL insights into business-friendly visual
 
 ---
 
-### 🧠 Data Modeling (Power BI)
+### Data Modeling (Power BI)
 
 * Implemented **star schema**:
 
@@ -554,16 +554,6 @@ An interactive dashboard to translate SQL insights into business-friendly visual
 
 📎 PBIX File:
 `/assets/business_analysis_powerbi.pbix`
-
----
-
-## 🚀 Key Takeaway
-
-This project demonstrates an end-to-end analytics workflow:
-
-* Transforming raw data using SQL
-* Building a scalable data model
-* Delivering actionable insights through Power BI
 
 ---
 ---
